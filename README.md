@@ -84,7 +84,7 @@
   <a href="https://x.com/Ugendar07" target="_blank">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
-  <a href="mailto:ugendar07@gmail.com" target="_blank">
+  <a href="mailto:ugender.kethavath@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>

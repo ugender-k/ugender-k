@@ -70,13 +70,15 @@
 </picture>
 </p>
 
-<h2>Consistency signal</h2>
+<h2>GitHub stats</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ugender-k&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119525710%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=ugender-k&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119525710%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="ugender-k contribution activity over the last year" />
-</picture>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=ugender-k&show_icons=true&hide_rank=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats for ugender-k" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ugender-k&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ugender-k&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 <hr />

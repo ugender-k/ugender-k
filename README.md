@@ -89,5 +89,3 @@
 <td width="38%" valign="middle" align="right"><a href="mailto:ugender.kethavath@gmail.com">Email</a><br /><a href="https://www.linkedin.com/in/kethavath-ugender/">LinkedIn</a></td>
 </tr>
 </table>
-
-<p align="center"><sub>Built on the Recruiter-ready template from <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>

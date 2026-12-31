@@ -1,90 +1,91 @@
-<h1 align="center">Hi there, I'm K Ugender👋</h1>
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · ugender-k</sub></p>
+<h1>K. Ugender</h1>
+<h2>Applied AI engineer</h2>
+<p>RAG systems, coding agents and LLM inference.</p>
+<p><strong>● AI Developer at ICRISAT</strong></p>
+<p><sub>Based in Hyderabad · M.Tech CSA, IISc Bangalore</sub></p>
+<p><a href="https://ugender-k.github.io/">Website</a> &nbsp;·&nbsp; <a href="https://ugender-k.github.io/#resume">Résumé</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/kethavath-ugender/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://x.com/Ugendar07">X</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ugender-k/ugender-k/main/assets/robot-light.svg" />
+  <img src="https://raw.githubusercontent.com/ugender-k/ugender-k/main/assets/robot-dark.svg" width="220" alt="A small robot typing code until the check passes" />
+</picture>
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Applied AI and backend · Python · Django · LangGraph · vLLM</p></td>
+<td width="33%" valign="top"><h3>Production</h3><p><a href="https://isat.icrisat.org">iSAT</a>, farm advisories built on RAG · BIKAS, national climate analytics</p></td>
+<td width="33%" valign="top"><h3>Team</h3><p>Led a team of seven across AI, backend and data infrastructure</p></td>
+</tr>
+</table>
+
+<h2>Proof at a glance</h2>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=AI+Developer+%40+ICRISAT;Building+ISAT+%26+BIKAS;LLM+%2B+RAG+systems+for+agri-climate+intelligence;M.Tech+CSA%2C+IISc+Bangalore" alt="Typing SVG" />
-  </a>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ugender-k/ugender-k/main/assets/proof-small-light.svg" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ugender-k/ugender-k/main/assets/proof-small-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ugender-k/ugender-k/main/assets/proof-light.svg" />
+  <img src="https://raw.githubusercontent.com/ugender-k/ugender-k/main/assets/proof-dark.svg" width="100%" alt="iSAT has 2,000 active users across 30 blocks. Preparing an advisory takes under 10 minutes, down from over 4 hours. Recall@10 is 80.0%, up from 61.7%, on 60 queries. BIKAS holds 200 GB of climate data covering 638 districts." />
+</picture>
 </p>
+
+<h2>Selected work</h2>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ugendar07&label=Profile%20views&color=2EA043&style=flat" alt="profile views" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ugender-k&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119525710%3Fv%3D4&repos=ugender-k%2Fmeterlatch%2Cugender-k%2Fratchet-agent%2Cugender-k%2Fllm-serving-platform%2Cugender-k%2Fdocpipe&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=ugender-k&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119525710%3Fv%3D4&repos=ugender-k%2Fmeterlatch%2Cugender-k%2Fratchet-agent%2Cugender-k%2Fllm-serving-platform%2Cugender-k%2Fdocpipe&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected repositories: meterlatch, ratchet-agent, llm-serving-platform and docpipe" />
+</picture>
 </p>
 
----
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/ugender-k/meterlatch">meterlatch</a></h3><p>OpenAI-compatible LLM gateway with token budgets shared across replicas.</p><p><sub>Python · Kafka · PostgreSQL</sub></p><p><a href="https://ugender-k.github.io/meterlatch/">Demo →</a></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/ugender-k/ratchet-agent">ratchet-agent</a></h3><p>Coding agent that resumes from its last checkpoint after a crash.</p><p><sub>Python · LangGraph · MCP</sub></p><p><a href="https://ugender-k.github.io/ratchet-agent/">Demo →</a></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/ugender-k/llm-serving-platform">llm-serving</a></h3><p>Qwen2.5 on CPU with vLLM. Batching raised throughput by 35.4%.</p><p><sub>vLLM · Kubernetes · Terraform</sub></p><p><a href="https://ugender-k.github.io/llm-serving-platform/">Demo →</a></p></td>
+</tr>
+</table>
 
-### 🌱 About Me
-
-- 🔭 AI Developer at **ICRISAT** (International Crops Research Institute for the Semi-Arid Tropics), working under the **Mission Mausam** initiative
-- 🏗️ Primary architect of two production platforms:
-  - **[ISAT](https://isat.icrisat.org)** — an LLM/RAG-powered agricultural advisory platform delivering block-level crop, weather, and contingency recommendations across Maharashtra
-  - **[BIKAS](http://65.0.242.164/bikas_in/)** — a national climate analytics platform built on Apache Druid, aggregating block-to-national-level data with a RAG layer for natural-language querying
-- 🎓 M.Tech in Computer Science and Automation from **IISc Bangalore**
-- 🔐 Academic background in cryptography research — distributed random beacons, decentralized bulletin boards, and Vickrey auction security proofs
-- 🛠️ I care about deterministic, auditable decision engines as much as the LLM layer on top of them
-- 💬 Ask me about RAG pipelines, agricultural decision systems, or scaling Django + Druid in production
-
----
-
-### 🧰 Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache%20Druid-29F1FB?style=for-the-badge&logo=apachedruid&logoColor=black" />
-  <img src="https://img.shields.io/badge/ChromaDB-6A5ACD?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/LiteLLM-1DA1F2?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" />
-</p>
-
----
-
-### 🧪 RAG Engineering Practices
-
-<p align="left">
-  <img src="https://img.shields.io/badge/RAG%20Evaluation-4B0082?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Guardrails-B22222?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-6A0DAD?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vector%20Search-DC244C?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Deterministic%20Decision%20Engines-2EA043?style=for-the-badge&logoColor=white" />
-</p>
-
-- Retrieval quality evaluation and grounding checks across multi-vector, multi-document corpora
-- Guardrail layers for scope validation and fallback handling on LLM responses (retry/backoff, structured error raising)
-- Hybrid architecture pattern: deterministic rule-based engines paired with LLM generation for auditability
-
----
-
-### 📊 GitHub Stats
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ugender-k&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ugender-k&layout=compact&theme=github_dark&hide_border=true" />
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ugender-k/ugender-k/main/assets/toolkit-small-light.svg" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ugender-k/ugender-k/main/assets/toolkit-small-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ugender-k/ugender-k/main/assets/toolkit-light.svg" />
+  <img src="https://raw.githubusercontent.com/ugender-k/ugender-k/main/assets/toolkit-dark.svg" width="100%" alt="AI: LangGraph, LiteLLM, vLLM, PyTorch, RAG evaluation; Backend: Python, C++, SQL, Django, FastAPI; Data: Kafka, Redis, Apache Druid, Qdrant, ChromaDB; Infrastructure: AWS, Docker, Kubernetes, Terraform, GitHub Actions" />
+</picture>
 </p>
+
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ugender-k&theme=github-dark-blue&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ugender-k&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119525710%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ugender-k&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F119525710%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="ugender-k contribution activity over the last year" />
+</picture>
 </p>
 
----
+<hr />
 
-### 🔗 Connect with me
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk</h2><p>Ask me about RAG pipelines, coding agents or serving LLMs.</p></td>
+<td width="38%" valign="middle" align="right"><a href="mailto:ugender.kethavath@gmail.com">Email</a><br /><a href="https://www.linkedin.com/in/kethavath-ugender/">LinkedIn</a></td>
+</tr>
+</table>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/kethavath-ugender/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://x.com/Ugendar07" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="mailto:ugender.kethavath@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<p align="center"><sub>Built on the Recruiter-ready template from <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>

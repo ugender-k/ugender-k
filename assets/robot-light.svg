@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="A small robot typing code until the check passes"><style>
+.b{fill:#0969da}.t{fill:#a5b1c0}.g{fill:#1a7f37}.p{fill:#8250df}
+@media (prefers-reduced-motion:no-preference){
+.bar{transform-box:fill-box;transform-origin:left;animation:8s ease-out infinite}@keyframes b1{0%,6%{transform:scaleX(0)}12%,100%{transform:none}}.b1{animation-name:b1}@keyframes b2{0%,13%{transform:scaleX(0)}19%,100%{transform:none}}.b2{animation-name:b2}@keyframes b3{0%,20%{transform:scaleX(0)}26%,100%{transform:none}}.b3{animation-name:b3}@keyframes b4{0%,27%{transform:scaleX(0)}33%,100%{transform:none}}.b4{animation-name:b4}@keyframes b5{0%,34%{transform:scaleX(0)}40%,100%{transform:none}}.b5{animation-name:b5}@keyframes b6{0%,41%{transform:scaleX(0)}47%,100%{transform:none}}.b6{animation-name:b6}@keyframes b7{0%,48%{transform:scaleX(0)}54%,100%{transform:none}}.b7{animation-name:b7}@keyframes b8{0%,55%{transform:scaleX(0)}61%,100%{transform:none}}.b8{animation-name:b8}
+.code{animation:code 8s infinite}@keyframes code{0%,94%{opacity:1}99%,100%{opacity:0}}
+.ok{transform-box:fill-box;transform-origin:center;animation:ok 8s infinite}@keyframes ok{0%,66%{opacity:0;transform:scale(.3)}70%{opacity:1;transform:scale(1.15)}73%,94%{opacity:1;transform:none}99%,100%{opacity:0;transform:none}}
+.bot{animation:bob 2s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-6px)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}@keyframes blink{0%,92%,100%{transform:none}96%{transform:scaleY(.1)}}
+.lamp{animation:lamp 1s ease-in-out infinite alternate}@keyframes lamp{from{opacity:.35}}
+.hand{animation:tap .32s ease-in-out infinite alternate}.hand+.hand{animation-delay:-.32s}@keyframes tap{to{transform:translateY(-9px)}}
+}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dbe9ff"/><stop offset=".55" stop-color="#f8fafd"/><stop offset="1" stop-color="#ece4fb"/></linearGradient></defs>
+<rect x="1.5" y="1.5" width="397" height="397" rx="28" fill="url(#g)" stroke="#c3d3e8" stroke-width="3"/>
+<rect x="36" y="34" width="328" height="190" rx="16" fill="#ffffff" stroke="#c3d3e8" stroke-width="3"/>
+<circle cx="60" cy="58" r="6" fill="#ff5f57"/><circle cx="80" cy="58" r="6" fill="#febc2e"/><circle cx="100" cy="58" r="6" fill="#28c840"/>
+<g class="code"><rect class="bar b1 b" x="60" y="84" width="70" height="11" rx="5.5"/><rect class="bar b2 t" x="138" y="84" width="96" height="11" rx="5.5"/><rect class="bar b3 t" x="80" y="109" width="110" height="11" rx="5.5"/><rect class="bar b4 g" x="198" y="109" width="54" height="11" rx="5.5"/><rect class="bar b5 p" x="80" y="134" width="48" height="11" rx="5.5"/><rect class="bar b6 t" x="136" y="134" width="130" height="11" rx="5.5"/><rect class="bar b7 b" x="60" y="159" width="84" height="11" rx="5.5"/><rect class="bar b8 g" x="152" y="159" width="60" height="11" rx="5.5"/></g>
+<g class="ok"><circle cx="318" cy="122" r="25" fill="#1a7f37"/><path d="M307 122l8 9 15-17" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="bot"><path d="M200 222v-18" stroke="#a9bdd4" stroke-width="6"/><circle class="lamp" cx="200" cy="200" r="9" fill="#0969da"/>
+<rect x="122" y="246" width="156" height="38" rx="14" fill="#7f95b0"/><rect x="136" y="218" width="128" height="94" rx="28" fill="#a9bdd4"/>
+<rect x="150" y="234" width="100" height="56" rx="20" fill="#0d1117"/>
+<rect class="eye" x="172" y="246" width="14" height="22" rx="7" fill="#58a6ff"/><rect class="eye" x="214" y="246" width="14" height="22" rx="7" fill="#58a6ff"/>
+<path d="M191 275q9 7 18 0" fill="none" stroke="#58a6ff" stroke-width="4" stroke-linecap="round"/></g>
+<rect class="hand" x="92" y="318" width="34" height="24" rx="12" fill="#a9bdd4"/><rect class="hand" x="274" y="318" width="34" height="24" rx="12" fill="#a9bdd4"/>
+<rect x="112" y="300" width="176" height="62" rx="12" fill="#eaf1fa" stroke="#c3d3e8" stroke-width="3"/><path d="M190 322l-10 9 10 9M210 322l10 9-10 9" fill="none" stroke="#0969da" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="70" y="360" width="260" height="10" rx="5" fill="#7f95b0"/></svg>

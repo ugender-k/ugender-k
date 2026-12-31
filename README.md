@@ -3,7 +3,7 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · ugender-k</sub></p>
+<p><sub> ugender-k</sub></p>
 <h1>K. Ugender</h1>
 <h2>Applied AI engineer</h2>
 <p>RAG systems, coding agents and LLM inference.</p>
